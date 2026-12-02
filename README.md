@@ -29,4 +29,4 @@
 
 <img src="./assets/store.svg" width="100%" alt="General store. Modelling: Python, PyTorch, TensorFlow, Keras, scikit-learn, XGBoost, CatBoost, LSTM, BiLSTM, Transformers, pandas, NumPy, Jupyter, Colab. Automation: n8n, webhooks, REST APIs, Python scripting, Ansible, GitHub Actions. Delivery: FastAPI, React, Docker, Jenkins, GitLab CI, Nexus, Prometheus, Grafana, AWS, Azure. Security: Splunk, Elastic Stack, Wazuh, Burp Suite, Wireshark, OWASP ZAP, pfSense, Snort, Keycloak, Active Directory, PingCastle, T-Pot.">
 
-<img src="https://raw.githubusercontent.com/RayenBal/RayenBal/output/goldrush.svg" width="100%" alt="Gold rush: this year's GitHub contributions drawn as gold nuggets that a rider collects.">
+<img src="./assets/goldrush.svg" width="100%" alt="Gold rush: this year's GitHub contributions drawn as gold nuggets that a rider collects.">
