@@ -1,81 +1,43 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
-  <img src="./assets/hero-light.svg" width="100%" alt="Mohamed Rayen Balghouthi, AI/ML engineer. Machine-learning models for climate and environmental time series. Research consultant with Abu Dhabi University and UCL; trained in DevSecOps and cybersecurity.">
-</picture>
+<img src="./assets/hero.svg" width="100%" alt="Mohamed Rayen Balghouthi joined the party. Class: AI/ML engineer. Subclass: DevSecOps and security. Base: Tunis, Tunisia. Builds machine-learning models for climate and environmental time series, secures the pipelines they run on, and automates the boring parts with n8n.">
 
-[LinkedIn](https://linkedin.com/in/rayen-balghouthi-b3465418b) &nbsp;&nbsp;&nbsp; [Email](mailto:medrayen.balghouthi@gmail.com) &nbsp;&nbsp;&nbsp; [Live web app](https://sisal-gap-filler.vercel.app/) &nbsp;&nbsp;&nbsp; [Paper code and data](https://github.com/RayenBal/Sisalv3-Paper)
+<p>
+<a href="https://linkedin.com/in/rayen-balghouthi-b3465418b"><img src="https://img.shields.io/badge/LinkedIn-3b5dc9?style=for-the-badge&logo=linkedin&logoColor=f4f4f4" alt="LinkedIn"></a>
+<a href="mailto:medrayen.balghouthi@gmail.com"><img src="https://img.shields.io/badge/Email-ef7d57?style=for-the-badge&logo=gmail&logoColor=1a1c2c" alt="Email"></a>
+<a href="https://sisal-gap-filler.vercel.app/"><img src="https://img.shields.io/badge/Play_the_web_app-ffcd75?style=for-the-badge&logo=vercel&logoColor=1a1c2c" alt="Web app"></a>
+<a href="https://github.com/RayenBal/Sisalv3-Paper"><img src="https://img.shields.io/badge/Paper_code-a7f070?style=for-the-badge&logo=github&logoColor=1a1c2c" alt="Paper code"></a>
+</p>
 
-## Selected work
+<img src="./assets/stats.svg" width="100%" alt="Stats: machine learning, time series and forecasting, research and reproducibility, automation with n8n, DevSecOps, security operations. Equipped: Python, n8n, PyTorch and TensorFlow, Docker and Ansible, Splunk and Wazuh, Burp Suite. Guild: Abu Dhabi University and UCL. Languages: English, French, Arabic, Portuguese.">
 
-<a href="https://github.com/RayenBal/Sisalv3-Paper">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/work-sisal-dark.svg">
-  <img src="./assets/work-sisal-light.svg" width="100%" alt="Gap filling in speleothem records: machine-learning imputation of four proxies across SISALv3, tested on unseen caves and on gaps cut from measured records. Applied Computing and Geosciences, under revision.">
-</picture>
-</a>
+## Quest log
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/work-rainfall-dark.svg">
-  <img src="./assets/work-rainfall-light.svg" width="100%" alt="Rainfall forecasting in the Medjerda Basin: hybrid deep-learning models that reconstruct and forecast rainfall from historical records.">
-</picture>
+<a href="https://github.com/RayenBal/Sisalv3-Paper"><img src="./assets/quest-sisal.svg" width="100%" alt="Main quest: gap filling in speleothem records. Five models fill gaps in 59 stalagmites from 41 caves and are tested on caves they have never seen. Paper in Applied Computing and Geosciences, in review."></a>
+<img src="./assets/quest-rain.svg" width="100%" alt="Main quest: rainfall forecasting in the Medjerda Basin, Tunisia, with hybrid deep-learning models.">
+<img src="./assets/quest-n8n.svg" width="100%" alt="Side quest: automation with n8n, chaining workflows, sub-workflows and webhooks to connect APIs, AI models and data.">
+<img src="./assets/quest-soc.svg" width="100%" alt="Side quest: automated SOC for a banking network with Splunk, the Elastic Stack, SOAR and a T-Pot honeypot.">
+<img src="./assets/quest-cicd.svg" width="100%" alt="Side quest: secure delivery pipeline with Jenkins, Docker, Nexus, OWASP Top 10 checks, Ansible, Prometheus and Grafana.">
 
 <details>
-<summary><b>How the speleothem study is evaluated</b></summary>
+<summary><b>Quest notes: how the speleothem study is evaluated</b></summary>
 <br>
 
 - **Data:** SISALv3, 18,004 samples from 59 stalagmites in 41 caves. Targets: δ¹⁸O, δ¹³C, Mg/Ca and Sr/Ca.
-- **Models:** random forest, XGBoost, CatBoost, BiLSTM and Transformer, compared with linear interpolation and a ridge
+- **Party:** random forest, XGBoost, CatBoost, BiLSTM and Transformer, against linear interpolation and a ridge
   baseline on climate covariates.
-- **Unseen caves (41 folds):** each cave is held out in turn, and the models predict its proxies without having seen it.
+- **Unseen caves (41 folds):** each cave is held out in turn and predicted without the models having seen it.
 - **Gaps in measured records (46 folds):** a contiguous block is removed from a record and predicted from the rest.
-- **No leakage:** imputation, scaling and feature filtering are fitted inside each training fold, and hyper-parameters
-  are tuned with cave-grouped inner cross-validation.
-- **Open:** [code, data and results](https://github.com/RayenBal/Sisalv3-Paper) and the
+- **No leakage:** all preprocessing is fitted inside each training fold; hyper-parameters are tuned with cave-grouped
+  inner cross-validation.
+- **Loot:** [code, data and results](https://github.com/RayenBal/Sisalv3-Paper) and a
   [web app](https://sisal-gap-filler.vercel.app/) that runs the trained models.
 
 </details>
 
-### Security background
+## Journey
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/work-soc-dark.svg">
-  <img src="./assets/work-soc-light.svg" width="100%" alt="Automated SOC for a banking network: SIEM on Splunk and the Elastic Stack, SOAR automation and a T-Pot honeypot across LAN, DMZ and SOC zones.">
-</picture>
+<img src="./assets/journey.svg" width="100%" alt="Journey: engineering degree at ESPRIT, 2020 to 2025, top 5 of the class; network and security engineering internship in Fortaleza, Brazil, 2023; DevSecOps engineering internship at ESPRIT, 2024; AI/ML researcher and research consultant with Abu Dhabi University and UCL since 2025.">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/work-cicd-dark.svg">
-  <img src="./assets/work-cicd-light.svg" width="100%" alt="Secure delivery pipeline: Jenkins, Docker and Nexus with OWASP Top 10 checks, Ansible automation and Prometheus and Grafana monitoring.">
-</picture>
-
-Also: identity and access management with Active Directory and Keycloak, audited with PingCastle; and a segmented
-network with pfSense, Snort and OpenVPN, tested against simulated denial-of-service traffic.
-
-## Experience
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/experience-dark.svg">
-  <img src="./assets/experience-light.svg" width="100%" alt="Experience: AI/ML research with Abu Dhabi University and UCL since 2025; DevSecOps internship at ESPRIT in 2024; network and security internship at Juventude Digital in Brazil in 2023; engineering degree in computer science at ESPRIT, 2020 to 2025, top 5 of the class.">
-</picture>
-
-## Toolbox
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/toolbox-dark.svg">
-  <img src="./assets/toolbox-light.svg" width="100%" alt="Toolbox. Modelling: Python, PyTorch, TensorFlow and Keras, scikit-learn, XGBoost, CatBoost, LSTM and BiLSTM, Transformers. Data and research: pandas, NumPy, Jupyter, Google Colab. Delivery: FastAPI, React, Docker, Jenkins, GitLab CI, GitHub Actions, Ansible, Nexus, Prometheus, Grafana, AWS, Azure. Security: Splunk, Elastic Stack, Wazuh, Burp Suite, Wireshark, OWASP ZAP, pfSense, Snort, Keycloak, Active Directory, PingCastle, T-Pot.">
-</picture>
-
-<details>
-<summary><b>Languages and programmes</b></summary>
-<br>
-
-- English (C2), French (C2), Arabic (native), Portuguese (A2)
-- AIESEC Global Talent, Fortaleza, Brazil (2023)
-- Hashgraph Developer Course, The Hashgraph Association (2024)
-- UAE AI Summer Camp (2021)
-
-</details>
-
-<br>
+<img src="./assets/inventory.svg" width="100%" alt="Inventory. Modelling: Python, PyTorch, TensorFlow, Keras, scikit-learn, XGBoost, CatBoost, LSTM and BiLSTM, Transformers, pandas, NumPy, Jupyter. Automation: n8n, webhooks, REST APIs, Python scripting, Ansible, GitHub Actions. Delivery: FastAPI, React, Docker, Jenkins, GitLab CI, Nexus, Prometheus, Grafana, AWS, Azure. Security: Splunk, Elastic Stack, Wazuh, Burp Suite, Wireshark, OWASP ZAP, pfSense, Snort, Keycloak, Active Directory, PingCastle, T-Pot.">
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RayenBal/RayenBal/output/github-snake-dark.svg">
